@@ -1,0 +1,119 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eaf7ee;
+    color: #1b4332;
+}
+
+header {
+    background: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 25px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.game {
+    grid-row: span 2;
+}
+
+#track {
+    background: linear-gradient(#b7e4c7, #74c69d);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.tortoise-row {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    gap: 10px;
+}
+
+.tortoise {
+    font-size: 32px;
+    transition: margin-left 0.5s;
+}
+
+.lane {
+    flex: 1;
+    height: 35px;
+    background: #d8f3dc;
+    border: 2px dashed #40916c;
+    border-radius: 20px;
+    position: relative;
+}
+
+.lake {
+    font-size: 30px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2d6a4f;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #40916c;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #95d5b2;
+}
+
+.reset {
+    background: #e76f51;
+}
+
+#priorityList li {
+    background: #d8f3dc;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#winner {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e76f51;
+}
+
+@media (max-width: 750px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .game {
+        grid-row: auto;
+    }
+}

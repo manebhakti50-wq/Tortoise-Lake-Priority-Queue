@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tortoise Lake Priority Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🐢 Tortoise Lake Race</h1>
+        <p>Priority Queue - Nearest First with Swap</p>
+    </header>
+
+    <main>
+        <section class="game">
+            <h2>Race Track</h2>
+            <div id="track"></div>
+            <p id="winner"></p>
+        </section>
+
+        <section class="controls">
+            <h2>Game Controls</h2>
+
+            <label>Choose Tortoise:</label>
+            <select id="tortoiseSelect">
+                <option value="0">Tortoise 1</option>
+                <option value="1">Tortoise 2</option>
+                <option value="2">Tortoise 3</option>
+                <option value="3">Tortoise 4</option>
+            </select>
+
+            <button onclick="moveTortoise()">Move Toward Lake</button>
+
+            <h3>Swap Tortoises</h3>
+
+            <select id="swapA">
+                <option value="0">Tortoise 1</option>
+                <option value="1">Tortoise 2</option>
+                <option value="2">Tortoise 3</option>
+                <option value="3">Tortoise 4</option>
+            </select>
+
+            <select id="swapB">
+                <option value="0">Tortoise 1</option>
+                <option value="1">Tortoise 2</option>
+                <option value="2">Tortoise 3</option>
+                <option value="3">Tortoise 4</option>
+            </select>
+
+            <button onclick="swapTortoises()">🔄 Swap</button>
+
+            <button class="reset" onclick="resetGame()">Reset Game</button>
+        </section>
+
+        <section class="priority">
+            <h2>Priority Queue</h2>
+            <p>Nearest Tortoise First</p>
+            <ol id="priorityList"></ol>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
